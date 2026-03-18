@@ -1,0 +1,739 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww29200\viewh15540\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\
+<title>Interview Prep \'97 Civil Service</title>\
+<style>\
+  :root \{\
+    --bg: #ffffff;\
+    --bg-secondary: #f7f7f5;\
+    --bg-tertiary: #f0efe9;\
+    --bg-info: #e6f1fb;\
+    --bg-success: #eaf3de;\
+    --bg-warning: #faeeda;\
+    --bg-danger: #fcebeb;\
+    --text: #1a1a18;\
+    --text-secondary: #5f5e5a;\
+    --text-tertiary: #888780;\
+    --text-info: #0c447c;\
+    --text-success: #27500a;\
+    --text-warning: #633806;\
+    --text-danger: #791f1f;\
+    --border: rgba(0,0,0,0.12);\
+    --border-md: rgba(0,0,0,0.22);\
+    --border-info: rgba(12,68,124,0.3);\
+    --border-success: rgba(39,80,10,0.25);\
+    --border-warning: rgba(99,56,6,0.25);\
+    --border-danger: rgba(121,31,31,0.25);\
+    --radius-md: 8px;\
+    --radius-lg: 12px;\
+    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;\
+  \}\
+  @media (prefers-color-scheme: dark) \{\
+    :root \{\
+      --bg: #1c1c1a;\
+      --bg-secondary: #242422;\
+      --bg-tertiary: #2c2c29;\
+      --bg-info: #0c1e30;\
+      --bg-success: #0f1f06;\
+      --bg-warning: #1f1404;\
+      --bg-danger: #1f0808;\
+      --text: #e8e7e1;\
+      --text-secondary: #a8a7a0;\
+      --text-tertiary: #6e6d68;\
+      --text-info: #85b7eb;\
+      --text-success: #97c459;\
+      --text-warning: #ef9f27;\
+      --text-danger: #f09595;\
+      --border: rgba(255,255,255,0.1);\
+      --border-md: rgba(255,255,255,0.18);\
+      --border-info: rgba(133,183,235,0.3);\
+      --border-success: rgba(151,196,89,0.25);\
+      --border-warning: rgba(239,159,39,0.25);\
+      --border-danger: rgba(240,149,149,0.25);\
+    \}\
+  \}\
+  * \{ box-sizing: border-box; margin: 0; padding: 0; \}\
+  body \{ font-family: var(--font); background: var(--bg-tertiary); color: var(--text); min-height: 100vh; \}\
+  .shell \{ max-width: 780px; margin: 0 auto; padding: 0 1rem 4rem; \}\
+  .api-bar \{ background: var(--bg); border-bottom: 0.5px solid var(--border); padding: 10px 1rem; display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 100; \}\
+  .api-bar-label \{ font-size: 12px; color: var(--text-secondary); white-space: nowrap; \}\
+  .api-bar input \{ flex: 1; font-size: 12px; padding: 5px 8px; border: 0.5px solid var(--border-md); border-radius: var(--radius-md); background: var(--bg-secondary); color: var(--text); font-family: var(--font); \}\
+  .api-bar input:focus \{ outline: none; border-color: var(--border-info); \}\
+  .api-status \{ font-size: 11px; white-space: nowrap; padding: 3px 8px; border-radius: 999px; background: var(--bg-warning); color: var(--text-warning); \}\
+  .api-status.ok \{ background: var(--bg-success); color: var(--text-success); \}\
+  .nav-tabs \{ display: flex; border-bottom: 0.5px solid var(--border); margin-bottom: 2rem; background: var(--bg); \}\
+  .nav-tab \{ flex: 1; padding: 12px 8px; font-size: 13px; color: var(--text-secondary); cursor: pointer; border: none; background: transparent; font-family: var(--font); border-bottom: 2px solid transparent; transition: all 0.15s; text-align: center; \}\
+  .nav-tab:hover \{ color: var(--text); background: var(--bg-secondary); \}\
+  .nav-tab.active \{ color: var(--text); border-bottom-color: var(--text); font-weight: 500; \}\
+  .nav-tab:disabled \{ opacity: 0.4; cursor: not-allowed; \}\
+  .page \{ display: none; padding-top: 1.5rem; \}\
+  .page.active \{ display: block; \}\
+  .stepper \{ display: flex; margin-bottom: 2rem; \}\
+  .step \{ flex: 1; display: flex; flex-direction: column; align-items: flex-start; position: relative; \}\
+  .step:not(:last-child)::after \{ content: ''; position: absolute; top: 14px; left: calc(50% + 14px); right: calc(-50% + 14px); height: 0.5px; background: var(--border); \}\
+  .step-dot \{ width: 28px; height: 28px; border-radius: 50%; border: 0.5px solid var(--border-md); background: var(--bg); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; color: var(--text-secondary); transition: all 0.2s; z-index: 1; \}\
+  .step-dot.active \{ background: var(--bg-info); color: var(--text-info); border-color: var(--border-info); \}\
+  .step-dot.done \{ background: var(--bg-success); color: var(--text-success); border-color: var(--border-success); \}\
+  .step-label \{ font-size: 11px; color: var(--text-tertiary); margin-top: 6px; white-space: nowrap; \}\
+  .step-label.active \{ color: var(--text); font-weight: 500; \}\
+  .panel \{ display: none; \}\
+  .panel.active \{ display: block; \}\
+  .card \{ background: var(--bg); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1rem; \}\
+  label \{ display: block; font-size: 13px; color: var(--text-secondary); margin-bottom: 6px; font-weight: 500; \}\
+  input[type=text], textarea, select \{ width: 100%; font-size: 14px; padding: 8px 10px; border: 0.5px solid var(--border-md); border-radius: var(--radius-md); background: var(--bg); color: var(--text); font-family: var(--font); transition: border-color 0.15s; \}\
+  input[type=text]:focus, textarea:focus, select:focus \{ outline: none; border-color: var(--border-info); \}\
+  textarea \{ resize: vertical; line-height: 1.5; \}\
+  .field \{ margin-bottom: 1rem; \}\
+  .field:last-child \{ margin-bottom: 0; \}\
+  .btn \{ font-size: 13px; padding: 8px 18px; border-radius: var(--radius-md); border: 0.5px solid var(--border-md); background: transparent; color: var(--text); cursor: pointer; font-family: var(--font); transition: all 0.15s; \}\
+  .btn:hover \{ background: var(--bg-secondary); \}\
+  .btn:disabled \{ opacity: 0.4; cursor: not-allowed; \}\
+  .btn-primary \{ background: var(--text); color: var(--bg); border-color: transparent; \}\
+  .btn-primary:hover \{ opacity: 0.85; \}\
+  .btn-ghost \{ color: var(--text-secondary); font-size: 12px; border-color: transparent; background: transparent; \}\
+  .btn-ghost:hover \{ color: var(--text); background: var(--bg-secondary); \}\
+  .grade-badges \{ display: flex; flex-wrap: wrap; gap: 6px; \}\
+  .grade-badge \{ padding: 5px 12px; border-radius: 999px; font-size: 12px; border: 0.5px solid var(--border-md); cursor: pointer; transition: all 0.15s; color: var(--text-secondary); background: var(--bg); \}\
+  .grade-badge.selected \{ background: var(--bg-info); color: var(--text-info); border-color: var(--border-info); \}\
+  .tag-row \{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; \}\
+  .tag \{ display: inline-flex; align-items: center; gap: 4px; background: var(--bg-info); color: var(--text-info); border-radius: 999px; padding: 3px 10px; font-size: 12px; \}\
+  .tag-remove \{ cursor: pointer; font-size: 14px; line-height: 1; opacity: 0.7; \}\
+  .tag-remove:hover \{ opacity: 1; \}\
+  .tag-input-row \{ display: flex; gap: 8px; \}\
+  .tag-input-row input \{ flex: 1; \}\
+  .pill \{ display: inline-flex; align-items: center; gap: 6px; border-radius: var(--radius-md); padding: 8px 12px; font-size: 13px; width: 100%; margin-bottom: 1rem; \}\
+  .pill-info \{ background: var(--bg-info); color: var(--text-info); \}\
+  .pill-warning \{ background: var(--bg-warning); color: var(--text-warning); \}\
+  .pill-success \{ background: var(--bg-success); color: var(--text-success); \}\
+  .pill-danger \{ background: var(--bg-danger); color: var(--text-danger); \}\
+  .upload-grid \{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1rem; \}\
+  .file-slot \{ border: 0.5px solid var(--border); border-radius: var(--radius-md); padding: 12px; \}\
+  .file-slot-label \{ font-size: 12px; color: var(--text-secondary); font-weight: 500; margin-bottom: 8px; \}\
+  .file-slot-inner \{ border: 0.5px dashed var(--border-md); border-radius: var(--radius-md); padding: 14px 10px; text-align: center; cursor: pointer; transition: all 0.15s; \}\
+  .file-slot-inner:hover \{ border-color: var(--border-info); background: var(--bg-info); \}\
+  .file-slot-inner.has-file \{ border-style: solid; border-color: var(--border-success); background: var(--bg-success); \}\
+  .file-slot-name \{ font-size: 12px; color: var(--text); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; \}\
+  .file-slot-status \{ font-size: 11px; color: var(--text-secondary); margin-top: 2px; \}\
+  .file-slot-status.ok \{ color: var(--text-success); \}\
+  .parsing-bar \{ background: var(--bg-info); border-radius: var(--radius-md); padding: 10px 14px; font-size: 13px; color: var(--text-info); display: flex; align-items: center; gap: 10px; margin-bottom: 1rem; \}\
+  .spinner \{ width: 14px; height: 14px; border: 1.5px solid var(--border-info); border-top-color: var(--text-info); border-radius: 50%; animation: spin 0.7s linear infinite; flex-shrink: 0; \}\
+  @keyframes spin \{ to \{ transform: rotate(360deg); \} \}\
+  .extracted-card \{ background: var(--bg-success); border: 0.5px solid var(--border-success); border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 1rem; \}\
+  .extracted-title \{ font-size: 12px; font-weight: 500; color: var(--text-success); margin-bottom: 8px; \}\
+  .extracted-items \{ display: flex; flex-wrap: wrap; gap: 6px; \}\
+  .extracted-item \{ background: var(--bg); border: 0.5px solid var(--border-success); border-radius: 999px; padding: 3px 10px; font-size: 12px; color: var(--text); \}\
+  .behaviours-grid \{ display: grid; grid-template-columns: 1fr 1fr; gap: 8px; \}\
+  .behaviour-item \{ display: flex; align-items: flex-start; gap: 8px; padding: 10px; border: 0.5px solid var(--border); border-radius: var(--radius-md); cursor: pointer; transition: all 0.15s; user-select: none; background: var(--bg); \}\
+  .behaviour-item:hover \{ border-color: var(--border-md); background: var(--bg-secondary); \}\
+  .behaviour-item.selected \{ border-color: var(--border-info); background: var(--bg-info); \}\
+  .behaviour-item.priority \{ border-color: var(--border-warning); background: var(--bg-warning); \}\
+  .behaviour-name \{ font-size: 13px; font-weight: 500; color: var(--text); \}\
+  .behaviour-desc \{ font-size: 11px; color: var(--text-secondary); margin-top: 2px; \}\
+  .behaviour-item.selected .behaviour-name \{ color: var(--text-info); \}\
+  .behaviour-item.priority .behaviour-name \{ color: var(--text-warning); \}\
+  .priority-badge \{ display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 999px; background: var(--bg-warning); color: var(--text-warning); border: 0.5px solid var(--border-warning); margin-left: 6px; \}\
+  .legend \{ display: flex; gap: 16px; margin-bottom: 12px; flex-wrap: wrap; \}\
+  .legend-item \{ display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-secondary); \}\
+  .legend-dot \{ width: 10px; height: 10px; border-radius: 2px; \}\
+  .summary-row \{ display: flex; gap: 8px; padding: 8px 0; border-bottom: 0.5px solid var(--border); \}\
+  .summary-row:last-child \{ border-bottom: none; \}\
+  .summary-key \{ font-size: 13px; color: var(--text-secondary); width: 150px; flex-shrink: 0; \}\
+  .summary-val \{ font-size: 13px; color: var(--text); flex: 1; \}\
+  .nav-row \{ display: flex; justify-content: space-between; align-items: center; margin-top: 1.5rem; \}\
+  .progress-hint \{ font-size: 12px; color: var(--text-tertiary); \}\
+  .section-title \{ font-size: 18px; font-weight: 500; color: var(--text); margin-bottom: 4px; \}\
+  .section-sub \{ font-size: 13px; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6; \}\
+  .divider \{ height: 0.5px; background: var(--border); margin: 1.5rem 0; \}\
+  .sim-header \{ display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.5rem; \}\
+  .sim-stats \{ display: flex; gap: 8px; flex-wrap: wrap; \}\
+  .stat \{ background: var(--bg-secondary); border-radius: var(--radius-md); padding: 6px 12px; font-size: 12px; color: var(--text-secondary); \}\
+  .stat span \{ font-weight: 500; color: var(--text); \}\
+  .behaviour-tag \{ display: inline-flex; align-items: center; gap: 5px; background: var(--bg-warning); color: var(--text-warning); border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 500; margin-bottom: 12px; \}\
+  .question-text \{ font-size: 15px; color: var(--text); line-height: 1.7; margin-bottom: 1rem; \}\
+  .mode-toggle \{ display: flex; gap: 6px; margin-bottom: 12px; \}\
+  .mode-btn \{ font-size: 12px; padding: 5px 12px; border-radius: 999px; border: 0.5px solid var(--border-md); background: transparent; color: var(--text-secondary); cursor: pointer; font-family: var(--font); transition: all 0.15s; \}\
+  .mode-btn.active \{ background: var(--bg-info); color: var(--text-info); border-color: var(--border-info); \}\
+  .answer-area \{ display: none; \}\
+  .answer-area.active \{ display: block; \}\
+  .voice-area \{ border: 0.5px solid var(--border-md); border-radius: var(--radius-md); padding: 1rem; background: var(--bg-secondary); \}\
+  .rec-row \{ display: flex; align-items: center; gap: 12px; \}\
+  .rec-btn \{ display: flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; border: 0.5px solid var(--border-md); background: var(--bg); color: var(--text); cursor: pointer; font-family: var(--font); font-size: 13px; transition: all 0.15s; \}\
+  .rec-btn.recording \{ background: var(--bg-danger); color: var(--text-danger); border-color: var(--border-danger); \}\
+  .rec-dot \{ width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex-shrink: 0; \}\
+  .rec-btn.recording .rec-dot \{ animation: pulse 1s ease-in-out infinite; \}\
+  @keyframes pulse \{ 0%,100%\{opacity:1\} 50%\{opacity:0.3\} \}\
+  .rec-timer \{ font-size: 13px; color: var(--text-secondary); font-variant-numeric: tabular-nums; \}\
+  .transcript-box \{ margin-top: 10px; font-size: 13px; color: var(--text-secondary); min-height: 40px; line-height: 1.6; border-top: 0.5px solid var(--border); padding-top: 10px; \}\
+  .transcript-box.has-text \{ color: var(--text); \}\
+  .action-row \{ display: flex; gap: 8px; align-items: center; margin-top: 12px; flex-wrap: wrap; \}\
+  .feedback-loading \{ display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-secondary); margin-top: 1rem; \}\
+  .feedback-stream \{ background: var(--bg-secondary); border: 0.5px solid var(--border); border-radius: var(--radius-md); padding: 1rem; margin-top: 1rem; font-size: 14px; color: var(--text); line-height: 1.7; white-space: pre-wrap; display: none; max-height: 500px; overflow-y: auto; \}\
+  .feedback-stream.visible \{ display: block; \}\
+  .start-screen \{ text-align: center; padding: 3rem 1rem 2rem; \}\
+  .start-icon \{ width: 56px; height: 56px; border-radius: 50%; background: var(--bg-info); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; \}\
+  .start-title \{ font-size: 20px; font-weight: 500; color: var(--text); margin-bottom: 8px; \}\
+  .start-sub \{ font-size: 14px; color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6; max-width: 480px; margin-left: auto; margin-right: auto; \}\
+  .profile-pills \{ display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 1.5rem; \}\
+  .profile-pill \{ background: var(--bg-secondary); border-radius: 999px; padding: 4px 12px; font-size: 12px; color: var(--text-secondary); border: 0.5px solid var(--border); \}\
+  .pace-row \{ display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 1.5rem; \}\
+  .pace-label \{ font-size: 13px; color: var(--text-secondary); \}\
+  .pace-btns \{ display: flex; gap: 6px; \}\
+  .pace-btn \{ font-size: 12px; padding: 5px 14px; border-radius: 999px; border: 0.5px solid var(--border-md); background: var(--bg); color: var(--text-secondary); cursor: pointer; font-family: var(--font); transition: all 0.15s; \}\
+  .pace-btn.active \{ color: var(--text); font-weight: 500; box-shadow: 0 0 0 1px var(--border-md); \}\
+  .q-dots \{ display: flex; gap: 6px; margin-bottom: 1rem; \}\
+  .q-dot \{ width: 8px; height: 8px; border-radius: 50%; background: var(--border-md); transition: all 0.2s; \}\
+  .q-dot.done \{ background: var(--text-success); \}\
+  .q-dot.active \{ background: var(--text-info); \}\
+  @media (max-width: 520px) \{\
+    .upload-grid \{ grid-template-columns: 1fr; \}\
+    .behaviours-grid \{ grid-template-columns: 1fr; \}\
+    .nav-tabs .nav-tab \{ font-size: 11px; padding: 10px 4px; \}\
+    .sim-header \{ flex-direction: column; gap: 10px; \}\
+  \}\
+</style>\
+</head>\
+<body>\
+\
+<div class="api-bar">\
+  <span class="api-bar-label">Anthropic API key</span>\
+  <input type="password" id="api-key-input" placeholder="sk-ant-..." oninput="checkApiKey()" autocomplete="off" />\
+  <span class="api-status" id="api-status">Not set</span>\
+</div>\
+\
+<div style="max-width:780px;margin:0 auto;padding:0 1rem;">\
+  <div style="padding-top:1.5rem;margin-bottom:0;">\
+    <div style="font-size:22px;font-weight:500;color:var(--text);">Interview Prep</div>\
+    <div style="font-size:14px;color:var(--text-secondary);margin-top:4px;">Civil service edition</div>\
+  </div>\
+  <div class="nav-tabs" style="margin-top:1rem;">\
+    <button class="nav-tab active" id="tab-setup" onclick="switchTab('setup')">Context setup</button>\
+    <button class="nav-tab" id="tab-sim" onclick="switchTab('sim')" disabled>Interview simulator</button>\
+    <button class="nav-tab" id="tab-tips" onclick="switchTab('tips')">Prep tips</button>\
+  </div>\
+</div>\
+\
+<div class="shell">\
+\
+<div class="page active" id="page-setup">\
+  <div class="stepper">\
+    <div class="step"><div class="step-dot active" id="dot-0">1</div><div class="step-label active" id="lbl-0">Documents</div></div>\
+    <div class="step"><div class="step-dot" id="dot-1">2</div><div class="step-label" id="lbl-1">About you</div></div>\
+    <div class="step"><div class="step-dot" id="dot-2">3</div><div class="step-label" id="lbl-2">Target role</div></div>\
+    <div class="step"><div class="step-dot" id="dot-3">4</div><div class="step-label" id="lbl-3">Behaviours</div></div>\
+    <div class="step"><div class="step-dot" id="dot-4">5</div><div class="step-label" id="lbl-4">Experience</div></div>\
+    <div class="step"><div class="step-dot" id="dot-5">6</div><div class="step-label" id="lbl-5">Review</div></div>\
+  </div>\
+\
+  <div class="panel active" id="panel-0">\
+    <div class="section-title">Upload your documents</div>\
+    <div class="section-sub">Upload your CV and/or job description. The app will read them and pre-fill your profile \'97 you can review and edit everything before continuing.</div>\
+    <div class="upload-grid">\
+      <div class="file-slot">\
+        <div class="file-slot-label">CV / resume</div>\
+        <div class="file-slot-inner" id="cv-slot" onclick="document.getElementById('cv-input').click()">\
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-tertiary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:0 auto 6px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>\
+          <div class="file-slot-name" id="cv-name">Click to upload</div>\
+          <div class="file-slot-status" id="cv-status">PDF recommended</div>\
+        </div>\
+        <input type="file" id="cv-input" accept=".pdf,.doc,.docx" style="display:none" onchange="handleFile('cv',this)">\
+      </div>\
+      <div class="file-slot">\
+        <div class="file-slot-label">Job description</div>\
+        <div class="file-slot-inner" id="jd-slot" onclick="document.getElementById('jd-input').click()">\
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-tertiary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:0 auto 6px;"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>\
+          <div class="file-slot-name" id="jd-name">Click to upload</div>\
+          <div class="file-slot-status" id="jd-status">PDF recommended</div>\
+        </div>\
+        <input type="file" id="jd-input" accept=".pdf,.doc,.docx" style="display:none" onchange="handleFile('jd',this)">\
+      </div>\
+    </div>\
+    <div id="parsing-indicator" style="display:none;" class="parsing-bar">\
+      <div class="spinner"></div>\
+      <span id="parsing-msg">Reading your documents with AI...</span>\
+    </div>\
+    <div id="extracted-preview" style="display:none;" class="extracted-card">\
+      <div class="extracted-title">Extracted from your documents</div>\
+      <div class="extracted-items" id="extracted-items"></div>\
+    </div>\
+    <div id="parse-error" style="display:none;" class="pill pill-danger">Could not parse documents \'97 you can still continue and fill in details manually.</div>\
+    <div style="text-align:center;margin-top:8px;">\
+      <button class="btn btn-ghost" onclick="setupGoTo(1)">Skip \'97 enter details manually</button>\
+    </div>\
+    <div class="nav-row" style="margin-top:1rem;">\
+      <span class="progress-hint">Step 1 of 6</span>\
+      <button class="btn btn-primary" id="upload-continue-btn" onclick="setupGoTo(1)" disabled>Continue</button>\
+    </div>\
+  </div>\
+\
+  <div class="panel" id="panel-1">\
+    <div class="section-title">About you</div>\
+    <div class="section-sub">Review and confirm \'97 pre-filled from your CV where available.</div>\
+    <div class="card">\
+      <div class="field"><label>Your name</label><input type="text" id="name" placeholder="e.g. Alex Johnson" /></div>\
+      <div class="field"><label>Current department or organisation</label><input type="text" id="dept" placeholder="e.g. Ofgem, DESNZ, NESO..." /></div>\
+      <div class="field">\
+        <label>Current grade</label>\
+        <div class="grade-badges" id="current-grade-picker">\
+          <div class="grade-badge" data-val="AA">AA</div><div class="grade-badge" data-val="AO">AO</div><div class="grade-badge" data-val="EO">EO</div><div class="grade-badge" data-val="HEO">HEO</div><div class="grade-badge" data-val="SEO">SEO</div><div class="grade-badge" data-val="G7">Grade 7</div><div class="grade-badge" data-val="G6">Grade 6</div><div class="grade-badge" data-val="SCS1">SCS1 / DD</div><div class="grade-badge" data-val="SCS2">SCS2 / Dir</div>\
+        </div>\
+      </div>\
+      <div class="field"><label>Current role title</label><input type="text" id="current-role" placeholder="e.g. Grade 6 Policy Lead..." /></div>\
+    </div>\
+    <div class="nav-row"><button class="btn" onclick="setupGoTo(0)">Back</button><button class="btn btn-primary" onclick="setupGoTo(2)">Continue</button></div>\
+  </div>\
+\
+  <div class="panel" id="panel-2">\
+    <div class="section-title">Target role</div>\
+    <div class="section-sub">Review role details \'97 pre-filled from your job description where available.</div>\
+    <div class="card">\
+      <div class="field">\
+        <label>Target grade</label>\
+        <div class="grade-badges" id="target-grade-picker">\
+          <div class="grade-badge" data-val="AA">AA</div><div class="grade-badge" data-val="AO">AO</div><div class="grade-badge" data-val="EO">EO</div><div class="grade-badge" data-val="HEO">HEO</div><div class="grade-badge" data-val="SEO">SEO</div><div class="grade-badge" data-val="G7">Grade 7</div><div class="grade-badge" data-val="G6">Grade 6</div><div class="grade-badge" data-val="SCS1">SCS1 / DD</div><div class="grade-badge" data-val="SCS2">SCS2 / Dir</div>\
+        </div>\
+        <div id="scs-notice" style="display:none;margin-top:10px;" class="pill pill-warning">\
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1"/><path d="M8 9V5M8 11v.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>\
+          At SCS1/DD level all nine behaviours are assessed and will be auto-selected on the next step.\
+        </div>\
+      </div>\
+      <div class="field"><label>Role title</label><input type="text" id="target-title" placeholder="e.g. Deputy Director, Energy Markets Policy" /></div>\
+      <div class="field"><label>Department / organisation</label><input type="text" id="target-dept" placeholder="e.g. Ofgem, DESNZ..." /></div>\
+      <div class="field"><label>Job description summary</label><textarea id="jd-text" rows="5" placeholder="Pre-filled from uploaded JD, or paste key responsibilities here..."></textarea></div>\
+      <div class="field"><label>Technical domain (optional)</label><input type="text" id="domain" placeholder="e.g. energy markets, network charging, net zero transition..." /></div>\
+    </div>\
+    <div class="nav-row"><button class="btn" onclick="setupGoTo(1)">Back</button><button class="btn btn-primary" onclick="proceedFromTargetRole()">Continue</button></div>\
+  </div>\
+\
+  <div class="panel" id="panel-3">\
+    <div class="section-title">Behaviours</div>\
+    <div id="behaviours-intro"></div>\
+    <div class="card">\
+      <div class="legend" id="behaviours-legend"></div>\
+      <div class="behaviours-grid" id="behaviours-grid"></div>\
+    </div>\
+    <div class="field" style="margin-top:1rem;">\
+      <label>Interview format</label>\
+      <select id="format">\
+        <option value="">Select format (optional)...</option>\
+        <option value="strength">Strengths-based</option>\
+        <option value="behaviour">Behaviour-based (STAR)</option>\
+        <option value="mixed">Mixed (strengths + behaviours)</option>\
+        <option value="technical">Technical + behaviours</option>\
+        <option value="experience">Experience-based (SCS style)</option>\
+      </select>\
+    </div>\
+    <div class="nav-row"><button class="btn" onclick="setupGoTo(2)">Back</button><button class="btn btn-primary" onclick="setupGoTo(4)">Continue</button></div>\
+  </div>\
+\
+  <div class="panel" id="panel-4">\
+    <div class="section-title">Your experience</div>\
+    <div class="section-sub">Review and add to what's been extracted from your CV.</div>\
+    <div class="card">\
+      <div class="field"><label>Key achievements (2\'964 standout examples)</label><textarea id="achievements" rows="5" placeholder="e.g. Led cross-departmental work to reform network charging..."></textarea></div>\
+      <div class="field">\
+        <label>Key skills and strengths</label>\
+        <div class="tag-input-row"><input type="text" id="skill-input" placeholder="Type a skill and press Add" onkeydown="if(event.key==='Enter')addSkill()" /><button class="btn" onclick="addSkill()">Add</button></div>\
+        <div class="tag-row" id="skills-tags"></div>\
+      </div>\
+      <div class="field"><label>Biggest leadership challenge to date</label><textarea id="leadership-challenge" rows="3" placeholder="e.g. Leading a team through major restructure while maintaining delivery..."></textarea></div>\
+      <div class="field"><label>Most complex stakeholder situation</label><textarea id="stakeholder" rows="3" placeholder="e.g. Navigating conflicting positions between industry and consumer groups..."></textarea></div>\
+      <div class="field"><label>Development areas (optional)</label><textarea id="development" rows="2" placeholder="e.g. Presenting complex technical material to non-specialist audiences..."></textarea></div>\
+    </div>\
+    <div class="nav-row"><button class="btn" onclick="setupGoTo(3)">Back</button><button class="btn btn-primary" onclick="setupGoTo(5)">Review</button></div>\
+  </div>\
+\
+  <div class="panel" id="panel-5">\
+    <div class="section-title">Review your profile</div>\
+    <div class="section-sub">Check everything looks right before starting your mock interview.</div>\
+    <div class="card" id="summary-card"></div>\
+    <div class="nav-row" style="margin-top:1.5rem;">\
+      <button class="btn" onclick="setupGoTo(4)">Back</button>\
+      <button class="btn btn-primary" onclick="saveAndLaunch()">Save and start interview &#8599;</button>\
+    </div>\
+  </div>\
+</div>\
+\
+<div class="page" id="page-sim">\
+  <div id="sim-start" class="start-screen">\
+    <div class="start-icon">\
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text-info)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="var(--text-info)" stroke="none"/></svg>\
+    </div>\
+    <div class="start-title" id="sim-start-title">Ready when you are</div>\
+    <div class="start-sub" id="sim-start-sub">Complete your context profile first, then return here to begin your mock interview.</div>\
+    <div class="profile-pills" id="sim-profile-pills"></div>\
+    <div class="pace-row">\
+      <span class="pace-label">Pace:</span>\
+      <div class="pace-btns">\
+        <button class="pace-btn active" id="pace-flexible" onclick="setPace('flexible')">Flexible</button>\
+        <button class="pace-btn" id="pace-full" onclick="setPace('full')">Full mock</button>\
+      </div>\
+    </div>\
+    <div style="display:flex;flex-direction:column;align-items:center;gap:10px;">\
+      <button class="btn btn-primary" onclick="startInterview()" id="start-interview-btn" style="font-size:14px;padding:10px 32px;" disabled>Begin interview</button>\
+      <button class="btn btn-ghost" onclick="switchTab('tips')">Tip: how to structure a strong SCS1 answer</button>\
+    </div>\
+  </div>\
+\
+  <div id="sim-running" style="display:none;">\
+    <div class="sim-header">\
+      <div>\
+        <div style="font-size:16px;font-weight:500;color:var(--text);" id="sim-role-label">Mock interview</div>\
+        <div style="font-size:13px;color:var(--text-secondary);" id="sim-grade-label">SCS1 \'97 Deputy Director</div>\
+      </div>\
+      <div class="sim-stats">\
+        <div class="stat">Q <span id="q-num">1</span>/<span id="q-total">6</span></div>\
+        <div class="stat" id="timer-stat">0:00</div>\
+      </div>\
+    </div>\
+    <div class="q-dots" id="q-dots"></div>\
+    <div class="card">\
+      <div class="behaviour-tag" id="behaviour-tag">\
+        <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3" fill="currentColor" opacity="0.5"/></svg>\
+        <span id="behaviour-label">Seeing the big picture</span>\
+      </div>\
+      <div class="question-text" id="question-text">Loading...</div>\
+      <div class="mode-toggle">\
+        <button class="mode-btn active" id="mode-type-btn" onclick="setAnswerMode('type')">Type answer</button>\
+        <button class="mode-btn" id="mode-voice-btn" onclick="setAnswerMode('voice')">Voice answer</button>\
+      </div>\
+      <div class="answer-area active" id="area-type">\
+        <textarea id="typed-answer" rows="7" placeholder="Structure your answer using STAR \'97 Situation, Task, Action, Result. Take your time."></textarea>\
+      </div>\
+      <div class="answer-area" id="area-voice">\
+        <div class="voice-area">\
+          <div class="rec-row">\
+            <button class="rec-btn" id="rec-btn" onclick="toggleRecording()">\
+              <span class="rec-dot"></span>\
+              <span id="rec-label">Start recording</span>\
+            </button>\
+            <span class="rec-timer" id="rec-timer">0:00</span>\
+          </div>\
+          <div class="transcript-box" id="transcript-box">Your answer will appear here as you speak...</div>\
+          <div style="margin-top:8px;display:none;" id="transcript-edit-row">\
+            <label style="margin-bottom:4px;">Edit transcript if needed</label>\
+            <textarea id="transcript-edit" rows="4"></textarea>\
+          </div>\
+          <div style="margin-top:6px;" id="transcript-actions">\
+            <button class="btn btn-ghost" onclick="toggleTranscriptEdit()" id="edit-toggle-btn" style="display:none;">Edit transcript</button>\
+          </div>\
+        </div>\
+      </div>\
+    </div>\
+    <div class="feedback-loading" id="feedback-loading" style="display:none;">\
+      <div class="spinner"></div>\
+      <span>Analysing your answer...</span>\
+    </div>\
+    <div class="feedback-stream" id="feedback-stream"></div>\
+    <div class="action-row" id="action-row">\
+      <button class="btn btn-primary" id="submit-btn" onclick="submitAnswer()">Submit answer &#8599;</button>\
+      <button class="btn" id="next-btn" onclick="nextQuestion()" style="display:none;">Next question</button>\
+      <button class="btn btn-ghost" onclick="skipQuestion()">Skip</button>\
+      <button class="btn btn-ghost" onclick="showHint()">Get a hint</button>\
+    </div>\
+    <div class="divider"></div>\
+    <div style="display:flex;justify-content:space-between;align-items:center;">\
+      <span style="font-size:12px;color:var(--text-tertiary);" id="progress-label">Question 1 of 6</span>\
+      <button class="btn btn-ghost" onclick="endSession()">End session &amp; debrief</button>\
+    </div>\
+  </div>\
+</div>\
+\
+<div class="page" id="page-tips">\
+  <div style="max-width:620px;">\
+    <div class="section-title" style="margin-bottom:1rem;">Prep tips for SCS1 interviews</div>\
+    <div class="card" style="margin-bottom:1rem;">\
+      <div style="font-size:15px;font-weight:500;margin-bottom:8px;">STAR at SCS1 \'97 what changes</div>\
+      <div style="font-size:14px;color:var(--text-secondary);line-height:1.7;">\
+        <p style="margin-bottom:8px;">At G6 and below, STAR is about demonstrating competent execution. At SCS1, panels are assessing whether you think and operate at a strategic level. The bar shifts from "what did you do" to "what judgement did you exercise and what was the strategic impact".</p>\
+        <p style="margin-bottom:8px;"><strong>Situation</strong> \'97 set the strategic context, not just the operational scene. Two to three sentences. What were the stakes, the political complexity, why wasn't this straightforward?</p>\
+        <p style="margin-bottom:8px;"><strong>Task</strong> \'97 be explicit about your personal accountability. Avoid "we" \'97 own your role.</p>\
+        <p style="margin-bottom:8px;"><strong>Action</strong> \'97 selective, not exhaustive. Two or three high-leverage decisions. How did you exercise judgement? How did you influence upwards or across boundaries?</p>\
+        <p><strong>Result</strong> \'97 go beyond "it was delivered on time". What actually changed? What was the impact on the system or policy landscape? What did you learn?</p>\
+      </div>\
+    </div>\
+    <div class="card" style="margin-bottom:1rem;">\
+      <div style="font-size:15px;font-weight:500;margin-bottom:8px;">Timing</div>\
+      <div style="font-size:14px;color:var(--text-secondary);line-height:1.7;">Aim for 3\'964 minutes per answer. Under 2 minutes usually means insufficient depth. Over 5 minutes usually means too much situational detail and not enough on result.</div>\
+    </div>\
+    <div class="card" style="margin-bottom:1rem;">\
+      <div style="font-size:15px;font-weight:500;margin-bottom:8px;">The SCS1 mental check</div>\
+      <div style="font-size:14px;color:var(--text-secondary);line-height:1.7;">Before answering, ask: does this example show me operating at the boundary of my comfort zone? SCS1 panels probe for ambiguity, political complexity, and decisions where the right answer wasn't obvious. If your answer sounds clean and frictionless, it needs more texture.</div>\
+    </div>\
+    <div class="card">\
+      <div style="font-size:15px;font-weight:500;margin-bottom:8px;">Key behaviours at DD level</div>\
+      <div style="font-size:14px;color:var(--text-secondary);line-height:1.7;">\
+        <p style="margin-bottom:6px;"><strong>Seeing the big picture</strong> \'97 anticipate long-term impacts at national level; create joined-up strategies aligned to government priorities.</p>\
+        <p style="margin-bottom:6px;"><strong>Making effective decisions</strong> \'97 act decisively at strategic level; articulate risks across economic, environmental, political and social dimensions.</p>\
+        <p style="margin-bottom:6px;"><strong>Leadership</strong> \'97 remain visible; display passion for public service; inspire colleagues towards a long-term vision.</p>\
+        <p style="margin-bottom:6px;"><strong>Communicating and influencing</strong> \'97 influence ministers, industry, regulators; communicate with clarity and integrity.</p>\
+        <p><strong>Working together</strong> \'97 proactively build networks across and beyond the organisation; embed inclusive collaborative culture.</p>\
+      </div>\
+    </div>\
+  </div>\
+</div>\
+\
+</div>\
+\
+<script>\
+const BEHAVIOURS=[\{name:"Seeing the big picture",desc:"Anticipate long-term national/international impacts; shape joined-up strategies"\},\{name:"Changing and improving",desc:"Challenge the status quo; drive reform and continuous improvement"\},\{name:"Making effective decisions",desc:"Bold, evidence-based strategic decisions; articulate risks and trade-offs"\},\{name:"Leadership",desc:"Inspire and engage; visible, inclusive leadership at organisational level"\},\{name:"Communicating and influencing",desc:"Influence complex stakeholder ecosystems with clarity and integrity"\},\{name:"Working together",desc:"Build networks across organisational boundaries; embed collaborative culture"\},\{name:"Developing self and others",desc:"Build team capability; champion talent and professional development"\},\{name:"Managing a quality service",desc:"Deliver strategic service objectives with efficiency and customer focus"\},\{name:"Delivering at pace",desc:"Translate strategic priorities into clear objectives; drive timely delivery"\}];\
+const SCS_PRIORITY_DEFAULT=[0,1,2,3,4,5];\
+let setupStep=0,selectedBehaviours=new Set(),priorityBehaviours=new Set(),skills=[],currentGrade='',targetGrade='',isSCS=false,uploadedFiles=\{cv:null,jd:null\},parsedData=\{\},profile=null;\
+let simStep=0,simMode='type',simPace='flexible',isRecording=false,mediaRecorder=null,recInterval=null,recSeconds=0,sessionTimer=null,sessionSeconds=0,transcript='',editMode=false,answered=[],simQuestions=[];\
+\
+function getApiKey()\{return document.getElementById('api-key-input').value.trim();\}\
+function checkApiKey()\{const k=getApiKey(),s=document.getElementById('api-status');if(k.startsWith('sk-ant-')&&k.length>20)\{s.textContent='Ready';s.classList.add('ok');\}else\{s.textContent='Not set';s.classList.remove('ok');\}\}\
+function switchTab(t)\{document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.nav-tab').forEach(x=>x.classList.remove('active'));document.getElementById('page-'+t).classList.add('active');document.getElementById('tab-'+t).classList.add('active');\}\
+\
+function handleFile(type,input)\{\
+  const file=input.files[0];if(!file)return;\
+  uploadedFiles[type]=file;\
+  const slot=document.getElementById(type+'-slot'),nameEl=document.getElementById(type+'-name'),statusEl=document.getElementById(type+'-status');\
+  slot.classList.add('has-file');\
+  nameEl.textContent=file.name.length>26?file.name.substring(0,23)+'...':file.name;\
+  statusEl.textContent=(file.size/1024).toFixed(0)+' KB \'97 uploaded';statusEl.classList.add('ok');\
+  if(uploadedFiles.cv||uploadedFiles.jd)parseDocuments();\
+\}\
+\
+async function parseDocuments()\{\
+  const key=getApiKey();\
+  document.getElementById('parsing-indicator').style.display='flex';\
+  document.getElementById('parse-error').style.display='none';\
+  document.getElementById('upload-continue-btn').disabled=true;\
+  try\{\
+    const parts=[];\
+    for(const[type,file]of Object.entries(uploadedFiles))\{\
+      if(!file)continue;\
+      const b64=await fileToBase64(file);\
+      if(file.name.toLowerCase().endsWith('.pdf'))\{parts.push(\{type:'document',source:\{type:'base64',media_type:'application/pdf',data:b64\}\});\}\
+      else\{parts.push(\{type:'text',text:'['+type.toUpperCase()+' file: '+file.name+']'\});\}\
+    \}\
+    const typeList=Object.entries(uploadedFiles).filter(([,v])=>v).map(([k])=>k==='cv'?'CV':'job description').join(' and ');\
+    parts.push(\{type:'text',text:'You have been given the candidate\\'s '+typeList+'. Extract as JSON only, no preamble:\\n\{"name":"","currentRole":"","currentDept":"","currentGrade":"","targetRole":"","targetDept":"","targetGrade":"","jdSummary":"","domain":"","achievements":"","skills":[],"behavioursMentioned":[]\}\\nFor behavioursMentioned look for: Seeing the big picture, Changing and improving, Making effective decisions, Leadership, Communicating and influencing, Working together, Developing self and others, Managing a quality service, Delivering at pace. Return valid JSON only.'\});\
+    const headers=\{'Content-Type':'application/json'\};if(key)headers['x-api-key']=key;\
+    const res=await fetch('https://api.anthropic.com/v1/messages',\{method:'POST',headers,body:JSON.stringify(\{model:'claude-sonnet-4-20250514',max_tokens:1000,messages:[\{role:'user',content:parts\}]\})\});\
+    const data=await res.json();\
+    const text=(data.content||[]).map(c=>c.text||'').join('');\
+    parsedData=JSON.parse(text.replace(/```json|```/g,'').trim());\
+    applyParsedData();showExtractedPreview();\
+    document.getElementById('upload-continue-btn').disabled=false;\
+  \}catch(e)\{\
+    document.getElementById('parse-error').style.display='flex';\
+    document.getElementById('upload-continue-btn').disabled=false;\
+  \}\
+  document.getElementById('parsing-indicator').style.display='none';\
+\}\
+\
+function fileToBase64(file)\{return new Promise((res,rej)=>\{const r=new FileReader();r.onload=()=>res(r.result.split(',')[1]);r.onerror=()=>rej(new Error('fail'));r.readAsDataURL(file);\});\}\
+\
+function applyParsedData()\{\
+  if(parsedData.name)document.getElementById('name').value=parsedData.name;\
+  if(parsedData.currentRole)document.getElementById('current-role').value=parsedData.currentRole;\
+  if(parsedData.currentDept)document.getElementById('dept').value=parsedData.currentDept;\
+  if(parsedData.targetRole)document.getElementById('target-title').value=parsedData.targetRole;\
+  if(parsedData.targetDept)document.getElementById('target-dept').value=parsedData.targetDept;\
+  if(parsedData.jdSummary)document.getElementById('jd-text').value=parsedData.jdSummary;\
+  if(parsedData.domain)document.getElementById('domain').value=parsedData.domain;\
+  if(parsedData.achievements)document.getElementById('achievements').value=parsedData.achievements;\
+  if(parsedData.skills&&parsedData.skills.length)\{skills=parsedData.skills.slice(0,8);renderSkills();\}\
+  if(parsedData.currentGrade)\{const m=document.querySelector('#current-grade-picker [data-val="'+parsedData.currentGrade+'"]');if(m)m.click();\}\
+  if(parsedData.targetGrade)\{const m=document.querySelector('#target-grade-picker [data-val="'+parsedData.targetGrade+'"]');if(m)m.click();\}\
+  if(parsedData.behavioursMentioned&&parsedData.behavioursMentioned.length&&!isSCS)\{parsedData.behavioursMentioned.forEach(b=>\{const i=BEHAVIOURS.findIndex(x=>x.name.toLowerCase()===b.toLowerCase());if(i>=0)selectedBehaviours.add(i);\});\}\
+\}\
+\
+function showExtractedPreview()\{\
+  const chips=[];\
+  if(parsedData.name)chips.push(parsedData.name);\
+  if(parsedData.currentRole)chips.push(parsedData.currentRole);\
+  if(parsedData.currentGrade)chips.push(parsedData.currentGrade);\
+  if(parsedData.targetRole)chips.push(parsedData.targetRole);\
+  if(parsedData.domain)chips.push(parsedData.domain);\
+  if(parsedData.behavioursMentioned&&parsedData.behavioursMentioned.length)chips.push(parsedData.behavioursMentioned.length+' behaviours identified');\
+  if(parsedData.skills&&parsedData.skills.length)chips.push(parsedData.skills.length+' skills extracted');\
+  if(!chips.length)return;\
+  document.getElementById('extracted-items').innerHTML=chips.map(c=>'<span class="extracted-item">'+c+'</span>').join('');\
+  document.getElementById('extracted-preview').style.display='block';\
+\}\
+\
+function initGradePickers()\{\
+  document.getElementById('current-grade-picker').querySelectorAll('.grade-badge').forEach(b=>\{b.addEventListener('click',()=>\{document.querySelectorAll('#current-grade-picker .grade-badge').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');currentGrade=b.dataset.val;\});\});\
+  document.getElementById('target-grade-picker').querySelectorAll('.grade-badge').forEach(b=>\{b.addEventListener('click',()=>\{document.querySelectorAll('#target-grade-picker .grade-badge').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');targetGrade=b.dataset.val;isSCS=(targetGrade==='SCS1'||targetGrade==='SCS2');document.getElementById('scs-notice').style.display=isSCS?'flex':'none';if(isSCS)\{BEHAVIOURS.forEach((_,i)=>selectedBehaviours.add(i));SCS_PRIORITY_DEFAULT.forEach(i=>priorityBehaviours.add(i));\}else\{selectedBehaviours.clear();priorityBehaviours.clear();\}\});\});\
+\}\
+\
+function setupGoTo(step)\{\
+  document.getElementById('panel-'+setupStep).classList.remove('active');\
+  const pd=document.getElementById('dot-'+setupStep);pd.classList.remove('active');\
+  if(step>setupStep)\{pd.classList.add('done');pd.textContent='\uc0\u10003 ';\}\
+  document.getElementById('lbl-'+setupStep).classList.remove('active');\
+  setupStep=step;\
+  document.getElementById('panel-'+step).classList.add('active');\
+  const d=document.getElementById('dot-'+step);d.classList.remove('done');d.classList.add('active');d.textContent=step+1;\
+  document.getElementById('lbl-'+step).classList.add('active');\
+  if(step===5)buildSummary();\
+\}\
+\
+function proceedFromTargetRole()\{buildBehavioursPanel();setupGoTo(3);\}\
+\
+function buildBehavioursPanel()\{\
+  const intro=document.getElementById('behaviours-intro'),legend=document.getElementById('behaviours-legend');\
+  if(isSCS)\{intro.innerHTML='<div class="pill pill-success" style="margin-bottom:0.75rem;"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1"/><path d="M5 8l2 2 4-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>All nine behaviours auto-selected for SCS1/DD. Click any to mark as priority for this specific role.</div>';legend.innerHTML='<div class="legend-item"><div class="legend-dot" style="background:var(--bg-info);border:1px solid var(--border-info);"></div>Selected</div><div class="legend-item"><div class="legend-dot" style="background:var(--bg-warning);border:1px solid var(--border-warning);"></div>Priority</div>';\}\
+  else\{intro.innerHTML='<div class="section-sub" style="margin-bottom:1rem;">Select the behaviours being assessed \'97 typically 3\'965 are listed in the job advert.</div>';legend.innerHTML='';\}\
+  document.getElementById('behaviours-grid').innerHTML=BEHAVIOURS.map((b,i)=>\{const isP=priorityBehaviours.has(i),isSel=selectedBehaviours.has(i);let cls='behaviour-item'+(isP?' priority':(isSel?' selected':''));return '<div class="'+cls+'" onclick="toggleBehaviour('+i+')" id="bh-'+i+'"><input type="checkbox" '+(isSel||isP?'checked':'')+' onclick="event.preventDefault()"><div><div class="behaviour-name">'+b.name+(isP?'<span class="priority-badge">key</span>':'')+'</div><div class="behaviour-desc">'+b.desc+'</div></div></div>';\}).join('');\
+\}\
+\
+function toggleBehaviour(i)\{\
+  if(isSCS)\{if(priorityBehaviours.has(i))priorityBehaviours.delete(i);else priorityBehaviours.add(i);buildBehavioursPanel();\}\
+  else\{if(selectedBehaviours.has(i))selectedBehaviours.delete(i);else selectedBehaviours.add(i);const el=document.getElementById('bh-'+i);el.classList.toggle('selected');el.querySelector('input').checked=selectedBehaviours.has(i);\}\
+\}\
+\
+function addSkill()\{const input=document.getElementById('skill-input'),val=input.value.trim();if(!val)return;skills.push(val);input.value='';renderSkills();\}\
+function removeSkill(i)\{skills.splice(i,1);renderSkills();\}\
+function renderSkills()\{document.getElementById('skills-tags').innerHTML=skills.map((s,i)=>'<span class="tag">'+s+'<span class="tag-remove" onclick="removeSkill('+i+')">\'d7</span></span>').join('');\}\
+\
+function buildSummary()\{\
+  const allB=[...selectedBehaviours].map(i=>BEHAVIOURS[i].name),priorityB=[...priorityBehaviours].map(i=>BEHAVIOURS[i].name);\
+  const bD=isSCS?'All nine (priority: '+(priorityB.join(', ')||'none marked')+')':( allB.join(', ')||'None selected');\
+  const fmt=document.getElementById('format'),fV=fmt.options[fmt.selectedIndex]?.text||'\'97';\
+  const docs=[uploadedFiles.cv?'CV':null,uploadedFiles.jd?'Job description':null].filter(Boolean).join(', ')||'None';\
+  document.getElementById('summary-card').innerHTML=[['Name',document.getElementById('name').value||'\'97'],['Documents',docs],['Current grade',(currentGrade||'\'97')+' \'97 '+(document.getElementById('current-role').value||'\'97')],['Target',(targetGrade||'\'97')+' \'97 '+(document.getElementById('target-title').value||'\'97')+', '+(document.getElementById('target-dept').value||'\'97')],['Domain',document.getElementById('domain').value||'\'97'],['Format',fV],['Behaviours',bD],['Skills',skills.join(', ')||'None added']].map(([k,v])=>'<div class="summary-row"><span class="summary-key">'+k+'</span><span class="summary-val">'+v+'</span></div>').join('');\
+\}\
+\
+function saveAndLaunch()\{\
+  profile=\{name:document.getElementById('name').value,dept:document.getElementById('dept').value,currentGrade,currentRole:document.getElementById('current-role').value,targetGrade,targetTitle:document.getElementById('target-title').value,targetDept:document.getElementById('target-dept').value,domain:document.getElementById('domain').value,jd:document.getElementById('jd-text').value,isSCS,behaviours:isSCS?BEHAVIOURS.map(b=>b.name):[...selectedBehaviours].map(i=>BEHAVIOURS[i].name),priorityBehaviours:[...priorityBehaviours].map(i=>BEHAVIOURS[i].name),format:document.getElementById('format').value,achievements:document.getElementById('achievements').value,leadershipChallenge:document.getElementById('leadership-challenge').value,stakeholderSituation:document.getElementById('stakeholder').value,skills,development:document.getElementById('development').value\};\
+  buildSimQuestions();updateSimStartScreen();\
+  document.getElementById('tab-sim').disabled=false;switchTab('sim');\
+\}\
+\
+function buildSimQuestions()\{\
+  const priority=profile.priorityBehaviours.length?profile.priorityBehaviours:profile.behaviours.slice(0,6);\
+  const toUse=priority.slice(0,6);\
+  const domain=profile.domain||'energy regulation',org=profile.targetDept||profile.dept||'the organisation',role=profile.targetTitle||'Deputy Director';\
+  const qBank=\{'Seeing the big picture':org+'\\'s operating environment is shifting rapidly \'97 new institutions, ministerial priorities, and the pace of the energy transition. As a '+role+', how would you ensure your team\\'s work stays aligned with these broader strategic priorities, and how would you spot when the landscape is changing before being told to react?','Changing and improving':'Describe a time you identified that a significant change was needed \'97 in approach, process, or strategy \'97 and drove it through. How did you build the case, manage resistance, and sustain momentum? What does that tell us about how you\\'d lead reform at '+role+' level?','Making effective decisions':'Describe a time you had to make a significant decision under genuine uncertainty \'97 where the evidence was incomplete or contested and the stakes were high. How did you reach your decision, what trade-offs did you make, and what would you do differently now?','Leadership':'You\\'ve led teams and managed transitions. At '+role+' level the leadership challenge changes \'97 you\\'re setting culture, managing upwards, and often not in the room when key decisions get made. How have you already started developing that kind of leadership, and what do you think will be your hardest adjustment?','Communicating and influencing':'At '+role+' level you\\'ll need to influence outcomes you don\\'t directly control \'97 ministers, senior industry figures, other regulators. Describe a situation where you had to persuade a senior or resistant audience to change course. What was your approach and what did you learn?','Working together':domain+' increasingly requires '+org+' and partners to work in a genuinely joined-up way. Describe how you\\'ve built and maintained effective cross-organisational relationships, and how you\\'d approach that at '+role+' level where the politics are higher.','Developing self and others':'How have you actively built capability in your team \'97 not just performance management but developing people for future roles? Describe your approach and a specific example of its impact.','Managing a quality service':'Describe a situation where you had to deliver a high-quality output under significant pressure. How did you maintain standards and what would you do differently?','Delivering at pace':'Tell us about a time you had to drive delivery at pace in a complex environment where things weren\\'t going to plan. How did you maintain momentum without sacrificing quality?'\};\
+  simQuestions=toUse.map(b=>(\{behaviour:b,q:qBank[b]||'Tell us about a time you demonstrated '+b+' at a senior level.'\}));\
+\}\
+\
+function updateSimStartScreen()\{\
+  if(!profile)return;\
+  document.getElementById('sim-start-title').textContent='Ready when you are, '+(profile.name||'candidate');\
+  document.getElementById('sim-start-sub').textContent='Mock interview for '+(profile.targetTitle||'Deputy Director')+' ('+(profile.targetGrade||'SCS1')+') at '+(profile.targetDept||profile.dept||'your organisation')+'. Questions calibrated to your profile.';\
+  const pills=[(profile.currentGrade||'')+'\uc0\u8594 '+(profile.targetGrade||''),profile.targetDept||profile.dept,profile.domain,profile.priorityBehaviours.length+' priority behaviours'].filter(Boolean);\
+  document.getElementById('sim-profile-pills').innerHTML=pills.map(p=>'<span class="profile-pill">'+p+'</span>').join('');\
+  document.getElementById('start-interview-btn').disabled=false;\
+\}\
+\
+function setPace(p)\{simPace=p;document.getElementById('pace-flexible').classList.toggle('active',p==='flexible');document.getElementById('pace-full').classList.toggle('active',p==='full');\}\
+\
+function startInterview()\{\
+  answered=[];simStep=0;sessionSeconds=0;\
+  document.getElementById('sim-start').style.display='none';\
+  document.getElementById('sim-running').style.display='block';\
+  document.getElementById('q-total').textContent=simQuestions.length;\
+  buildQDots();loadSimQuestion(0);\
+  sessionTimer=setInterval(()=>\{sessionSeconds++;const m=Math.floor(sessionSeconds/60),s=sessionSeconds%60;document.getElementById('timer-stat').textContent=m+':'+String(s).padStart(2,'0');\},1000);\
+\}\
+\
+function buildQDots()\{document.getElementById('q-dots').innerHTML=simQuestions.map((_,i)=>'<div class="q-dot'+(i===0?' active':'')+'" id="qdot-'+i+'"></div>').join('');\}\
+\
+function loadSimQuestion(idx)\{\
+  simStep=idx;const q=simQuestions[idx];\
+  document.getElementById('q-num').textContent=idx+1;\
+  document.getElementById('progress-label').textContent='Question '+(idx+1)+' of '+simQuestions.length;\
+  document.getElementById('behaviour-label').textContent=q.behaviour;\
+  document.getElementById('question-text').textContent=q.q;\
+  document.getElementById('typed-answer').value='';\
+  document.getElementById('transcript-box').textContent='Your answer will appear here as you speak...';\
+  document.getElementById('transcript-box').classList.remove('has-text');\
+  document.getElementById('feedback-stream').classList.remove('visible');\
+  document.getElementById('feedback-stream').textContent='';\
+  document.getElementById('feedback-loading').style.display='none';\
+  document.getElementById('submit-btn').style.display='inline-flex';\
+  document.getElementById('next-btn').style.display='none';\
+  document.getElementById('transcript-edit-row').style.display='none';\
+  document.getElementById('edit-toggle-btn').style.display='none';\
+  transcript='';editMode=false;resetRecording();\
+  document.querySelectorAll('.q-dot').forEach((d,i)=>\{d.className='q-dot'+(i<idx?' done':(i===idx?' active':''));\});\
+  document.getElementById('sim-role-label').textContent=(profile.targetTitle||'Deputy Director')+' \'97 '+(profile.targetDept||profile.dept||'');\
+  document.getElementById('sim-grade-label').textContent=(profile.targetGrade||'SCS1')+' mock interview';\
+\}\
+\
+function setAnswerMode(m)\{simMode=m;document.getElementById('mode-type-btn').classList.toggle('active',m==='type');document.getElementById('mode-voice-btn').classList.toggle('active',m==='voice');document.getElementById('area-type').classList.toggle('active',m==='type');document.getElementById('area-voice').classList.toggle('active',m==='voice');\}\
+\
+async function toggleRecording()\{\
+  if(!isRecording)\{\
+    try\{\
+      const stream=await navigator.mediaDevices.getUserMedia(\{audio:true\});\
+      mediaRecorder=new MediaRecorder(stream);\
+      const SR=window.SpeechRecognition||window.webkitSpeechRecognition;\
+      if(SR)\{const recognition=new SR();recognition.continuous=true;recognition.interimResults=true;recognition.lang='en-GB';let finalT='';recognition.onresult=e=>\{let interim='';for(let i=e.resultIndex;i<e.results.length;i++)\{if(e.results[i].isFinal)finalT+=e.results[i][0].transcript+' ';else interim+=e.results[i][0].transcript;\}transcript=finalT+interim;const box=document.getElementById('transcript-box');box.textContent=transcript||'Listening...';box.classList.toggle('has-text',!!transcript);document.getElementById('transcript-edit').value=transcript;\};recognition.start();mediaRecorder._recognition=recognition;\}\
+      mediaRecorder.ondataavailable=()=>\{\};mediaRecorder.start();isRecording=true;recSeconds=0;\
+      document.getElementById('rec-btn').classList.add('recording');document.getElementById('rec-label').textContent='Stop recording';\
+      recInterval=setInterval(()=>\{recSeconds++;const m=Math.floor(recSeconds/60),s=recSeconds%60;document.getElementById('rec-timer').textContent=m+':'+String(s).padStart(2,'0');\},1000);\
+      document.getElementById('transcript-box').textContent='Listening...';\
+    \}catch(e)\{document.getElementById('transcript-box').textContent='Microphone access denied. Allow microphone access or switch to typing.';\}\
+  \}else\{stopRecording();\}\
+\}\
+\
+function stopRecording()\{\
+  if(mediaRecorder)\{if(mediaRecorder._recognition)try\{mediaRecorder._recognition.stop();\}catch(e)\{\}try\{mediaRecorder.stop();mediaRecorder.stream.getTracks().forEach(t=>t.stop());\}catch(e)\{\}\}\
+  isRecording=false;clearInterval(recInterval);\
+  document.getElementById('rec-btn').classList.remove('recording');document.getElementById('rec-label').textContent='Record again';\
+  document.getElementById('edit-toggle-btn').style.display='inline-flex';\
+  if(!transcript)document.getElementById('transcript-box').textContent='No speech detected \'97 try again or switch to typing.';\
+\}\
+\
+function resetRecording()\{if(isRecording)stopRecording();isRecording=false;clearInterval(recInterval);recSeconds=0;document.getElementById('rec-btn').classList.remove('recording');document.getElementById('rec-label').textContent='Start recording';document.getElementById('rec-timer').textContent='0:00';\}\
+function toggleTranscriptEdit()\{editMode=!editMode;document.getElementById('transcript-edit-row').style.display=editMode?'block':'none';document.getElementById('edit-toggle-btn').textContent=editMode?'Hide editor':'Edit transcript';\}\
+function getAnswer()\{if(simMode==='type')return document.getElementById('typed-answer').value.trim();if(editMode)return document.getElementById('transcript-edit').value.trim();return transcript.trim();\}\
+\
+async function callAPIStreaming(prompt,maxTokens)\{\
+  const key=getApiKey();\
+  const feedbackEl=document.getElementById('feedback-stream');\
+  feedbackEl.textContent='';feedbackEl.classList.add('visible');\
+  document.getElementById('feedback-loading').style.display='none';\
+  const res=await fetch('https://api.anthropic.com/v1/messages',\{method:'POST',headers:\{'Content-Type':'application/json','x-api-key':key\},body:JSON.stringify(\{model:'claude-sonnet-4-20250514',max_tokens:maxTokens||1000,stream:true,messages:[\{role:'user',content:prompt\}]\})\});\
+  const reader=res.body.getReader(),decoder=new TextDecoder();let buffer='';\
+  while(true)\{const\{done,value\}=await reader.read();if(done)break;buffer+=decoder.decode(value,\{stream:true\});const lines=buffer.split('\\n');buffer=lines.pop();for(const line of lines)\{if(line.startsWith('data: '))\{try\{const p=JSON.parse(line.slice(6));if(p.delta?.text)\{feedbackEl.textContent+=p.delta.text;feedbackEl.scrollTop=feedbackEl.scrollHeight;\}\}catch(e)\{\}\}\}\}\
+\}\
+\
+async function submitAnswer()\{\
+  const answer=getAnswer(),q=simQuestions[simStep];\
+  if(!answer)\{alert('Please provide an answer \'97 type one or record your voice.');return;\}\
+  answered.push(\{q:simStep,behaviour:q.behaviour,answer\});\
+  document.getElementById('submit-btn').style.display='none';\
+  document.getElementById('feedback-loading').style.display='flex';\
+  const prompt='I am practising for a '+(profile.targetTitle||'Deputy Director')+' ('+(profile.targetGrade||'SCS1')+') interview at '+(profile.targetDept||profile.dept||'my organisation')+'.\\n\\nMy profile: '+(profile.currentGrade||'G6')+', '+(profile.currentRole||'senior role')+'. Key experience: '+(profile.achievements||'policy and regulatory work')+'.\\n\\nQuestion (behaviour: '+q.behaviour+'):\\n"'+q.q+'"\\n\\nMy answer:\\n"'+answer+'"\\n\\nStructured feedback please:\\n1. Overall impression (2-3 sentences)\\n2. What worked well\\n3. What could be stronger \'97 concrete suggestions at SCS1 level\\n4. STAR check\\n5. One thing to remember for the next question\\n\\nBe direct and honest.'+(simPace==='flexible'?'\\n\\nAfter feedback, ask if I want to move on, retry, or end the session.':'');\
+  try\{await callAPIStreaming(prompt,1000);\}catch(e)\{document.getElementById('feedback-loading').style.display='none';document.getElementById('feedback-stream').textContent='Could not get feedback \'97 check your API key.';document.getElementById('feedback-stream').classList.add('visible');\}\
+  if(simPace==='flexible')\{document.getElementById('next-btn').style.display='inline-flex';\}else\{setTimeout(()=>nextQuestion(),800);\}\
+\}\
+\
+function nextQuestion()\{if(simStep<simQuestions.length-1)loadSimQuestion(simStep+1);else endSession();\}\
+function skipQuestion()\{if(simStep<simQuestions.length-1)loadSimQuestion(simStep+1);else endSession();\}\
+\
+async function showHint()\{\
+  const q=simQuestions[simStep];\
+  document.getElementById('feedback-loading').style.display='flex';\
+  try\{await callAPIStreaming('Give me a brief hint (3-4 sentences) on how to approach this interview question for a '+(profile.targetGrade||'SCS1')+' role. What should I include?\\n\\nQuestion: "'+q.q+'"\\nBehaviour: '+q.behaviour,400);\}\
+  catch(e)\{document.getElementById('feedback-stream').textContent='Could not load hint \'97 check your API key.';document.getElementById('feedback-stream').classList.add('visible');\}\
+\}\
+\
+async function endSession()\{\
+  clearInterval(sessionTimer);\
+  const mins=Math.floor(sessionSeconds/60),behavioursCovered=[...new Set(answered.map(a=>a.behaviour))].join(', ');\
+  document.getElementById('submit-btn').style.display='none';document.getElementById('next-btn').style.display='none';\
+  document.getElementById('feedback-loading').style.display='flex';\
+  try\{await callAPIStreaming('I have finished my mock interview for '+(profile.targetTitle||'Deputy Director')+' ('+(profile.targetGrade||'SCS1')+') at '+(profile.targetDept||profile.dept||'my organisation')+'. I answered '+answered.length+' of '+simQuestions.length+' questions in '+mins+' minutes. Behaviours covered: '+(behavioursCovered||'none')+'.\\n\\nPlease give me an overall session debrief: patterns you noticed, my readiness for this level, and the 2-3 things I should prioritise before a real interview.',1000);\}\
+  catch(e)\{document.getElementById('feedback-stream').textContent='Could not load debrief \'97 check your API key.';document.getElementById('feedback-stream').classList.add('visible');\}\
+\}\
+\
+initGradePickers();\
+</script>\
+</body>\
+</html>}
